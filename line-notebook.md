@@ -4813,5 +4813,49 @@ The sentences print 14 participants, one or two 96-channel platinum-metalized Ut
 25–174. status as previous list.
 175. Nisch original: 100 µm tip-to-tip. MCS: 100 µm, 200 µm, 500 µm. Neither document scores the pitch against the listings.
 176. Nisch: shunt >3 MΩ at 1 kHz. MCS: <100 kΩ (30 µm TiN) and 250–400 kΩ (10 µm). Neither document scores the shunt against the listings.
-177. (not started) Hahn 35.6% mean yield (41% to 34%) vs Sponheim ~40% SNR>1.5 at one year. Whether either paper scores the yield against the other.
-178. (not started) Hahn >50% arrays ≥20% over 3 years vs Sponheim nearly 50% year-long with >40% SNR>1.5. Whether either paper scores the longevity against the other.
+177. (started below) Hahn 35.6% mean yield (41% to 34%) vs Sponheim ~40% SNR>1.5 at one year. Whether either paper scores the yield against the other.
+178. (started below) Hahn >50% arrays ≥20% over 3 years vs Sponheim nearly 50% year-long with >40% SNR>1.5. Whether either paper scores the longevity against the other.
+
+### 35.6% vs ~40% SNR>1.5 (problem 177)
+Hahn et al. 2026: "the mean array yield (the percentage of electrodes recording spiking activity) was 35.6%. Arrays experienced a modest 7 percentage point average decline in yield between the first 3 months post-implant and the last 3 months of recording (a 41% yield in the first 3 months to a 34% yield in the last 3 months)." Already on the map.
+
+Sponheim / Collinger group, J Neural Eng 2021: "nearly 50% of implants exhibit year-long recordings with a yield greater than 40% of the total available electrodes displaying satisfactory quality (SNR > 1.5)." Already on the map.
+
+Neither paper scores the yield against the other. 35.6% (41% to 34%) mean yield of electrodes recording spiking activity and ~40% SNR>1.5 are separate. Not a quoted comparison.
+
+### ≥20% over 3 years vs year-long >40% SNR>1.5 (problem 178)
+Hahn et al. 2026: "over 50% of arrays maintaining at least 20% yield over the first 3 years (compared with the study by Sponheim et al., where less than 15% of arrays maintained a 20% yield)." Already on the map.
+
+Sponheim / Collinger group, J Neural Eng 2021: "Nearly 50% of implants: year-long recordings with >40% of available electrodes at SNR > 1.5." Already on the map.
+
+Neither paper scores the longevity against the other. >50% arrays ≥20% over 3 years and nearly 50% year-long with >40% SNR>1.5 are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Hahn 35.6% mean yield (41% to 34%) and Sponheim ~40% SNR>1.5 at one year are separate. Score unprinted.
+- Hahn >50% arrays ≥20% over 3 years and Sponheim nearly 50% year-long with >40% SNR>1.5 are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch still unquoted.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–176. status as previous list.
+177. Hahn: 35.6% mean yield (41% to 34%). Sponheim: ~40% SNR>1.5 at one year. Neither paper scores the yield against the other.
+178. Hahn: >50% arrays ≥20% over 3 years. Sponheim: nearly 50% year-long with >40% SNR>1.5. Neither paper scores the longevity against the other.
+179. (not started) Hahn 14 participants with one or two 96-channel platinum-metalized Utah vs Sponheim 55 arrays, 17 macaques + 2 humans. Whether either paper scores the cohort against the other.
+180. (not started) Hahn 7 percentage point decline (41% to 34%) vs Sponheim average lifespan 622 days. Whether either paper scores the decline against the lifespan.
