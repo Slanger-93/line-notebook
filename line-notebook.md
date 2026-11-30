@@ -4857,5 +4857,49 @@ Neither paper scores the longevity against the other. >50% arrays ≥20% over 3 
 25–176. status as previous list.
 177. Hahn: 35.6% mean yield (41% to 34%). Sponheim: ~40% SNR>1.5 at one year. Neither paper scores the yield against the other.
 178. Hahn: >50% arrays ≥20% over 3 years. Sponheim: nearly 50% year-long with >40% SNR>1.5. Neither paper scores the longevity against the other.
-179. (not started) Hahn 14 participants with one or two 96-channel platinum-metalized Utah vs Sponheim 55 arrays, 17 macaques + 2 humans. Whether either paper scores the cohort against the other.
-180. (not started) Hahn 7 percentage point decline (41% to 34%) vs Sponheim average lifespan 622 days. Whether either paper scores the decline against the lifespan.
+179. (started below) Hahn 14 participants with one or two 96-channel platinum-metalized Utah vs Sponheim 55 arrays, 17 macaques + 2 humans. Whether either paper scores the cohort against the other.
+180. (started below) Hahn 7 percentage point decline (41% to 34%) vs Sponheim average lifespan 622 days. Whether either paper scores the decline against the lifespan.
+
+### 14 participants vs 55 arrays (problem 179)
+Hahn et al. 2026: "Between 2004 and 2019, 14 participants were enrolled in the BrainGate and BrainGate2 pilot clinical trials; each participant had one or two 96-channel platinum-metalized Utah microelectrode arrays placed in cortex." Already on the map.
+
+Sponheim / Collinger group, J Neural Eng 2021: "55 arrays, 17 macaques + 2 humans, >6000 sessions." Already on the map.
+
+Neither paper scores the cohort against the other. 14 participants with one or two 96-channel platinum-metalized Utah and 55 arrays (17 macaques + 2 humans) are separate. Not a quoted comparison.
+
+### 7 percentage point decline vs 622 days (problem 180)
+Hahn et al. 2026: "Arrays experienced a modest 7 percentage point average decline in yield between the first 3 months post-implant and the last 3 months of recording (a 41% yield in the first 3 months to a 34% yield in the last 3 months)." Already on the map.
+
+Sponheim / Collinger group, J Neural Eng 2021: "Average lifespan of available recordings: 622 days." Already on the map.
+
+Neither paper scores the decline against the lifespan. 7 percentage point decline (41% to 34%) and 622 days are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Hahn 14 participants with one or two 96-channel platinum-metalized Utah and Sponheim 55 arrays (17 macaques + 2 humans) are separate. Score unprinted.
+- Hahn 7 percentage point decline (41% to 34%) and Sponheim 622 days are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch still unquoted.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–178. status as previous list.
+179. Hahn: 14 participants with one or two 96-channel platinum-metalized Utah. Sponheim: 55 arrays, 17 macaques + 2 humans. Neither paper scores the cohort against the other.
+180. Hahn: 7 percentage point decline (41% to 34%). Sponheim: average lifespan 622 days. Neither paper scores the decline against the lifespan.
+181. (not started) Hahn platinum-metalized Utah vs Sponheim IrOx tips superior yield vs Pt. Whether either paper scores the tip metal against the other.
+182. (not started) Hahn mean yield 35.6% of electrodes recording spiking activity vs Sponheim SNR > 1.5 bar. Whether either paper scores the yield definition against the other.
