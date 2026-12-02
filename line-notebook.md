@@ -4945,5 +4945,49 @@ Neither paper scores the yield definition against the other. Percentage of elect
 25–180. status as previous list.
 181. Hahn: platinum-metalized Utah. Sponheim: IrOx tips superior yield vs Pt. Neither paper scores the tip metal against the other.
 182. Hahn: mean yield 35.6% of electrodes recording spiking activity. Sponheim: SNR > 1.5. Neither paper scores the yield definition against the other.
-183. (not started) Hahn 96-channel platinum-metalized Utah vs MCS 59 recording + 1 reference. Whether either document scores the channel count against the other.
-184. (not started) Hahn 35.6% mean yield vs Middya 16 out of 60 electrodes with significant neuronal activity. Whether either paper scores the active-electrode percentage against the other.
+183. (started below) Hahn 96-channel platinum-metalized Utah vs MCS 59 recording + 1 reference. Whether either document scores the channel count against the other.
+184. (started below) Hahn 35.6% mean yield vs Middya 16 out of 60 electrodes with significant neuronal activity. Whether either paper scores the active-electrode percentage against the other.
+
+### 96-channel vs 59 + 1 (problem 183)
+Hahn et al. 2026: "each participant had one or two 96-channel platinum-metalized Utah microelectrode arrays placed in cortex." Already on the map.
+
+MCS / Hales et al. JVE 2010: "Each MEA has 59 recording electrodes and one internal ground electrode." Already on the map.
+
+Neither document scores the channel count against the other. 96-channel and 59 recording + 1 reference are separate. Not a quoted comparison.
+
+### 35.6% vs 16/60 (problem 184)
+Hahn et al. 2026: "the mean array yield (the percentage of electrodes recording spiking activity) was 35.6%." Already on the map.
+
+Middya et al. Adv Sci 2021: "significant neuronal activity could be observed in 16 out of 60 electrodes (59 recording electrodes and 1 reference electrode) on an average." Already on the map.
+
+Neither paper scores the active-electrode percentage against the other. 35.6% mean yield of electrodes recording spiking activity and 16/60 with significant neuronal activity are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Hahn 96-channel platinum-metalized Utah and MCS 59 recording + 1 reference are separate. Score unprinted.
+- Hahn 35.6% mean yield and Middya 16 out of 60 electrodes are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch still unquoted.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–182. status as previous list.
+183. Hahn: 96-channel platinum-metalized Utah. MCS: 59 recording + 1 reference. Neither document scores the channel count against the other.
+184. Hahn: 35.6% mean yield of electrodes recording spiking activity. Middya: 16 out of 60 electrodes with significant neuronal activity. Neither paper scores the active-electrode percentage against the other.
+185. (not started) Hahn 96-channel Utah vs CMOS 2,048 AP channels. Whether either document scores the simultaneous-channel bound against the other.
+186. (not started) Hahn 35.6% mean yield vs Utah SU/channel cluster 0.5–0.9. Whether either paper scores the percentage against the units-per-channel.
