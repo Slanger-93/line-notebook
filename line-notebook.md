@@ -4989,5 +4989,49 @@ Neither paper scores the active-electrode percentage against the other. 35.6% me
 25–182. status as previous list.
 183. Hahn: 96-channel platinum-metalized Utah. MCS: 59 recording + 1 reference. Neither document scores the channel count against the other.
 184. Hahn: 35.6% mean yield of electrodes recording spiking activity. Middya: 16 out of 60 electrodes with significant neuronal activity. Neither paper scores the active-electrode percentage against the other.
-185. (not started) Hahn 96-channel Utah vs CMOS 2,048 AP channels. Whether either document scores the simultaneous-channel bound against the other.
-186. (not started) Hahn 35.6% mean yield vs Utah SU/channel cluster 0.5–0.9. Whether either paper scores the percentage against the units-per-channel.
+185. (started below) Hahn 96-channel Utah vs CMOS 2,048 AP channels. Whether either document scores the simultaneous-channel bound against the other.
+186. (started below) Hahn 35.6% mean yield vs Utah SU/channel cluster 0.5–0.9. Whether either paper scores the percentage against the units-per-channel.
+
+### 96-channel vs 2,048 AP (problem 185)
+Hahn et al. 2026: "each participant had one or two 96-channel platinum-metalized Utah microelectrode arrays placed in cortex." Already on the map.
+
+IEEE JSSC 2017 / ISSCC 2016: "Simultaneous electrophysiology channels: 2,048 AP units." Already on the map.
+
+Neither document scores the simultaneous-channel bound against the other. 96-channel and 2,048 AP channels are separate. Not a quoted comparison.
+
+### 35.6% vs 0.5–0.9 SU/channel (problem 186)
+Hahn et al. 2026: "the mean array yield (the percentage of electrodes recording spiking activity) was 35.6%." Already on the map.
+
+Utah-array published unit yields: "SU/channel cluster around 0.5–0.9 in the human/macaque tables." Already on the map.
+
+Neither paper scores the percentage against the units-per-channel. 35.6% mean yield of electrodes recording spiking activity and 0.5–0.9 SU/channel are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Hahn 96-channel Utah and CMOS 2,048 AP channels are separate. Score unprinted.
+- Hahn 35.6% mean yield and Utah SU/channel cluster 0.5–0.9 are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch still unquoted.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–184. status as previous list.
+185. Hahn: 96-channel Utah. CMOS: 2,048 AP channels. Neither document scores the simultaneous-channel bound against the other.
+186. Hahn: 35.6% mean yield of electrodes recording spiking activity. Utah tables: 0.5–0.9 SU/channel. Neither paper scores the percentage against the units-per-channel.
+187. (not started) Hahn 96-channel Utah vs MCS 59 recording electrodes. Whether either document scores the electrode count against the other.
+188. (not started) Hahn mean yield 35.6% vs Friscourt median 56 kΩ impedance midpoint. Whether either paper scores the yield against the impedance.
