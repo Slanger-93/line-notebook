@@ -5033,5 +5033,49 @@ Neither paper scores the percentage against the units-per-channel. 35.6% mean yi
 25–184. status as previous list.
 185. Hahn: 96-channel Utah. CMOS: 2,048 AP channels. Neither document scores the simultaneous-channel bound against the other.
 186. Hahn: 35.6% mean yield of electrodes recording spiking activity. Utah tables: 0.5–0.9 SU/channel. Neither paper scores the percentage against the units-per-channel.
-187. (not started) Hahn 96-channel Utah vs MCS 59 recording electrodes. Whether either document scores the electrode count against the other.
-188. (not started) Hahn mean yield 35.6% vs Friscourt median 56 kΩ impedance midpoint. Whether either paper scores the yield against the impedance.
+187. (started below) Hahn 96-channel Utah vs MCS 59 recording electrodes. Whether either document scores the electrode count against the other.
+188. (started below) Hahn mean yield 35.6% vs Friscourt median 56 kΩ impedance midpoint. Whether either paper scores the yield against the impedance.
+
+### 96-channel vs 59 recording (problem 187)
+Hahn et al. 2026: "each participant had one or two 96-channel platinum-metalized Utah microelectrode arrays placed in cortex." Already on the map.
+
+MCS / Hales et al. JVE 2010: "Each MEA has 59 recording electrodes and one internal ground electrode." Already on the map.
+
+Neither document scores the electrode count against the other. 96-channel and 59 recording electrodes are separate. Not a quoted comparison.
+
+### 35.6% vs 56 kΩ (problem 188)
+Hahn et al. 2026: "the mean array yield (the percentage of electrodes recording spiking activity) was 35.6%." Already on the map.
+
+Friscourt et al. 2026: "Per-chip impedance midpoints... had a population median of 56 kΩ." Already on the map.
+
+Neither paper scores the yield against the impedance. 35.6% mean yield of electrodes recording spiking activity and 56 kΩ median impedance midpoint are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Hahn 96-channel Utah and MCS 59 recording electrodes are separate. Score unprinted.
+- Hahn 35.6% mean yield and Friscourt median 56 kΩ are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch still unquoted.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–186. status as previous list.
+187. Hahn: 96-channel Utah. MCS: 59 recording electrodes. Neither document scores the electrode count against the other.
+188. Hahn: 35.6% mean yield of electrodes recording spiking activity. Friscourt: median 56 kΩ impedance midpoint. Neither paper scores the yield against the impedance.
+189. (not started) Hahn 96-channel Utah vs Nisch 60 gold microelectrodes. Whether either document scores the electrode count against the other.
+190. (not started) Hahn 35.6% mean yield vs JVE 10–100 kΩ pass window. Whether either paper scores the yield against the impedance reject rule.
