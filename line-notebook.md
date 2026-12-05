@@ -5077,5 +5077,59 @@ Neither paper scores the yield against the impedance. 35.6% mean yield of electr
 25–186. status as previous list.
 187. Hahn: 96-channel Utah. MCS: 59 recording electrodes. Neither document scores the electrode count against the other.
 188. Hahn: 35.6% mean yield of electrodes recording spiking activity. Friscourt: median 56 kΩ impedance midpoint. Neither paper scores the yield against the impedance.
-189. (not started) Hahn 96-channel Utah vs Nisch 60 gold microelectrodes. Whether either document scores the electrode count against the other.
-190. (not started) Hahn 35.6% mean yield vs JVE 10–100 kΩ pass window. Whether either paper scores the yield against the impedance reject rule.
+189. (started below) Hahn 96-channel Utah vs Nisch 60 gold microelectrodes. Whether either document scores the electrode count against the other.
+190. (started below) Hahn 35.6% mean yield vs JVE 10–100 kΩ pass window. Whether either paper scores the yield against the impedance reject rule.
+
+### 96-channel vs 60 gold (problem 189)
+Hahn et al. 2026: "each participant had one or two 96-channel platinum-metalized Utah microelectrode arrays placed in cortex." Already on the map.
+
+Nisch et al. 1994: "The complete device incorporates an array of 60 gold microelectrodes (covered with platinum black), each 10 µm wide." Already on the map.
+
+Neither document scores the electrode count against the other. 96-channel and 60 gold microelectrodes are separate. Not a quoted comparison.
+
+### 35.6% vs 10–100 kΩ (problem 190)
+Hahn et al. 2026: "the mean array yield (the percentage of electrodes recording spiking activity) was 35.6%." Already on the map.
+
+Hales / JVE 2010: "Normal impedance readings around 1 kHz should range between 10,000 and 100,000 Ohms." Already on the map.
+
+Neither paper scores the yield against the impedance reject rule. 35.6% mean yield of electrodes recording spiking activity and 10–100 kΩ pass window are separate. Not a quoted comparison.
+
+### Maeda et al. 1995 PEA geometry and plating (fills empty fields on diameter and pitch)
+Maeda et al. 1995: "an 8 × 8 grid with 1 mm between adjacent electrodes (Fig. 1C), while the other consisted of a 10 mm diameter circular arrangement of 64 electrodes separated by about 500 µm (Fig. 1D)."
+
+Same paper: "The exposed electrode tips were platinized by electrolytic deposition of platinum black."
+
+Same paper: "100 µm × 50 µm"
+
+The sentences print an 8×8 grid with 1 mm spacing and a circular 64-electrode arrangement with ~500 µm separation, platinized tips, and 100 µm × 50 µm. Not scored against the prior MCS 100/200/500 µm pitches or Nisch 100 µm tip-to-tip. Different paper, different geometry.
+
+### Attempts / dead ends (continued)
+- Hahn 96-channel Utah and Nisch 60 gold microelectrodes are separate. Score unprinted.
+- Hahn 35.6% mean yield and JVE 10–100 kΩ are separate. Comparison not printed.
+- Maeda 1995 prints 8×8 with 1 mm, circular ~500 µm, platinized tips, 100 µm × 50 µm. Not scored against prior pitches or diameters.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch now quoted; prior "still unquoted" dead end remains as logged.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–188. status as previous list.
+189. Hahn: 96-channel Utah. Nisch: 60 gold microelectrodes. Neither document scores the electrode count against the other.
+190. Hahn: 35.6% mean yield of electrodes recording spiking activity. JVE: 10–100 kΩ pass window. Neither paper scores the yield against the impedance reject rule.
+191. (not started) Maeda 8×8 with 1 mm vs MCS common pitches 100 µm, 200 µm, 500 µm. Whether either document scores the spacing against the listings.
+192. (not started) Maeda platinized tips vs Nisch platinum black. Whether either paper scores the plating against the other.
