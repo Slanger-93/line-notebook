@@ -5175,5 +5175,49 @@ Neither paper scores the plating against the other. Platinized tips and platinum
 25–190. status as previous list.
 191. Maeda: 8×8 with 1 mm. MCS: 100 µm, 200 µm, 500 µm. Neither document scores the spacing against the listings.
 192. Maeda: platinized tips. Nisch: platinum black. Neither paper scores the plating against the other.
-193. (not started) Maeda circular ~500 µm vs MCS common pitches 100 µm, 200 µm, 500 µm. Whether either document scores the separation against the listings.
-194. (not started) Maeda 100 µm × 50 µm vs Nisch 10 µm. Whether either paper scores the tip size against the other.
+193. (started below) Maeda circular ~500 µm vs MCS common pitches 100 µm, 200 µm, 500 µm. Whether either document scores the separation against the listings.
+194. (started below) Maeda 100 µm × 50 µm vs Nisch 10 µm. Whether either paper scores the tip size against the other.
+
+### ~500 µm vs MCS pitches (problem 193)
+Maeda et al. 1995: "a 10 mm diameter circular arrangement of 64 electrodes separated by about 500 µm (Fig. 1D)." Already on the map.
+
+MCS datasheets: Common pitches: 100 µm, 200 µm, 500 µm. Already on the map.
+
+Neither document scores the separation against the listings. ~500 µm and 100/200/500 µm are separate. Not a quoted comparison.
+
+### 100 µm × 50 µm vs 10 µm (problem 194)
+Maeda et al. 1995: "100 µm × 50 µm" Already on the map.
+
+Nisch et al. 1994: "each 10 µm wide." Already on the map.
+
+Neither paper scores the tip size against the other. 100 µm × 50 µm and 10 µm are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Maeda circular ~500 µm and MCS 100/200/500 µm pitches are separate. Score unprinted.
+- Maeda 100 µm × 50 µm and Nisch 10 µm are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch now quoted; prior "still unquoted" dead end remains as logged.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–192. status as previous list.
+193. Maeda: circular ~500 µm. MCS: 100 µm, 200 µm, 500 µm. Neither document scores the separation against the listings.
+194. Maeda: 100 µm × 50 µm. Nisch: 10 µm. Neither paper scores the tip size against the other.
+195. (not started) Maeda 64 electrodes vs MCS 59 recording + 1 reference. Whether either document scores the electrode count against the other.
+196. (not started) Maeda 100 µm × 50 µm vs MCS 10 µm and 30 µm diameters. Whether either document scores the tip size against the listings.
