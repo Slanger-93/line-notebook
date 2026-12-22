@@ -5791,5 +5791,49 @@ Neither paper scores the plating against the other. Platinized tips and Pt-black
 25–218. status as previous list.
 219. Maeda: 1 mm spacing. Friscourt: 200 µm grid. Neither paper scores the spacing against the other.
 220. Maeda: platinized tips. Friscourt: Pt-black. Neither paper scores the plating against the other.
-221. (not started) Maeda circular ~500 µm vs Friscourt 200 µm grid. Whether either paper scores the separation against the other.
-222. (not started) Maeda 8×8 grid vs Friscourt 59 electrodes. Whether either paper scores the layout against the electrode count.
+221. (started below) Maeda circular ~500 µm vs Friscourt 200 µm grid. Whether either paper scores the separation against the other.
+222. (started below) Maeda 8×8 grid vs Friscourt 59 electrodes. Whether either paper scores the layout against the electrode count.
+
+### ~500 µm vs 200 µm grid (problem 221)
+Maeda et al. 1995: "a 10 mm diameter circular arrangement of 64 electrodes separated by about 500 µm (Fig. 1D)." Already on the map.
+
+Friscourt et al. 2026: "arranged on a 200 µm grid." Already on the map.
+
+Neither paper scores the separation against the other. ~500 µm and 200 µm grid are separate. Not a quoted comparison.
+
+### 8×8 vs 59 electrodes (problem 222)
+Maeda et al. 1995: "an 8 × 8 grid with 1 mm between adjacent electrodes (Fig. 1C)." Already on the map.
+
+Friscourt et al. 2026: "across the 59 electrodes of each chip." Already on the map.
+
+Neither paper scores the layout against the electrode count. 8×8 grid and 59 electrodes are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Maeda circular ~500 µm and Friscourt 200 µm grid are separate. Score unprinted.
+- Maeda 8×8 grid and Friscourt 59 electrodes are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch now quoted; prior "still unquoted" dead end remains as logged.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–220. status as previous list.
+221. Maeda: circular ~500 µm. Friscourt: 200 µm grid. Neither paper scores the separation against the other.
+222. Maeda: 8×8 grid. Friscourt: 59 electrodes. Neither paper scores the layout against the electrode count.
+223. (not started) Maeda 100 µm × 50 µm vs Hahn 96-channel. Whether either paper scores the tip size against the electrode count.
+224. (not started) Maeda circular 64 electrodes vs Hahn 96-channel platinum-metalized Utah. Whether either paper scores the electrode count against the other.
