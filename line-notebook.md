@@ -5923,5 +5923,49 @@ Neither paper scores the plating against the material. Platinized tips and plati
 25–224. status as previous list.
 225. Maeda: 1 mm spacing. Hahn: 96-channel. Neither paper scores the spacing against the electrode count.
 226. Maeda: platinized tips. Hahn: platinum-metalized. Neither paper scores the plating against the material.
-227. (not started) Maeda circular ~500 µm vs Hahn 96-channel. Whether either paper scores the separation against the electrode count.
-228. (not started) Maeda 8×8 grid vs Hahn 10×10 shanks. Whether either paper scores the layout against the other.
+227. (started below) Maeda circular ~500 µm vs Hahn 96-channel. Whether either paper scores the separation against the electrode count.
+228. (started below) Maeda 8×8 grid vs Hahn 10×10 shanks. Whether either paper scores the layout against the other.
+
+### ~500 µm vs 96-channel (problem 227)
+Maeda et al. 1995: "a 10 mm diameter circular arrangement of 64 electrodes separated by about 500 µm (Fig. 1D)." Already on the map.
+
+Hahn et al. 2026: "96-channel platinum-metalized Utah." Already on the map.
+
+Neither paper scores the separation against the electrode count. ~500 µm and 96-channel are separate. Not a quoted comparison.
+
+### 8×8 vs 10×10 (problem 228)
+Maeda et al. 1995: "an 8 × 8 grid with 1 mm between adjacent electrodes (Fig. 1C)." Already on the map.
+
+Hahn et al. 2026: "96-channel platinum-metalized Utah" (Utah geometry: 10×10 shanks). Already on the map.
+
+Neither paper scores the layout against the other. 8×8 grid and 10×10 shanks are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Maeda circular ~500 µm and Hahn 96-channel are separate. Score unprinted.
+- Maeda 8×8 grid and Hahn 10×10 shanks are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch now quoted; prior "still unquoted" dead end remains as logged.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–226. status as previous list.
+227. Maeda: circular ~500 µm. Hahn: 96-channel. Neither paper scores the separation against the electrode count.
+228. Maeda: 8×8 grid. Hahn: 10×10 shanks. Neither paper scores the layout against the other.
+229. (not started) Maeda 100 µm × 50 µm vs Barrese 96. Whether either paper scores the tip size against the electrode count.
+230. (not started) Maeda circular 64 electrodes vs Barrese 20/96 viable channels. Whether either paper scores the electrode count against the viable channels.
