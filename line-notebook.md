@@ -6011,5 +6011,49 @@ Neither paper scores the electrode count against the viable channels. 64 electro
 25–228. status as previous list.
 229. Maeda: 100 µm × 50 µm. Barrese: 96. Neither paper scores the tip size against the electrode count.
 230. Maeda: circular 64 electrodes. Barrese: 20/96 viable channels. Neither paper scores the electrode count against the viable channels.
-231. (not started) Maeda 1 mm spacing vs Barrese 735 days. Whether either paper scores the spacing against the explant time.
-232. (not started) Maeda platinized tips vs Barrese viable channels. Whether either paper scores the plating against the yield.
+231. (started below) Maeda 1 mm spacing vs Barrese 735 days. Whether either paper scores the spacing against the explant time.
+232. (started below) Maeda platinized tips vs Barrese viable channels. Whether either paper scores the plating against the yield.
+
+### 1 mm vs 735 days (problem 231)
+Maeda et al. 1995: "an 8 × 8 grid with 1 mm between adjacent electrodes (Fig. 1C)." Already on the map.
+
+Barrese et al. 2013: "735 days with 20/96 (21%) viable channels." Already on the map.
+
+Neither paper scores the spacing against the explant time. 1 mm and 735 days are separate. Not a quoted comparison.
+
+### Platinized tips vs viable channels (problem 232)
+Maeda et al. 1995: "The exposed electrode tips were platinized by electrolytic deposition of platinum black." Already on the map.
+
+Barrese et al. 2013: "20/96 (21%) viable channels." Already on the map.
+
+Neither paper scores the plating against the yield. Platinized tips and viable channels are separate. Not a quoted comparison.
+
+### Attempts / dead ends (continued)
+- Maeda 1 mm spacing and Barrese 735 days are separate. Score unprinted.
+- Maeda platinized tips and Barrese viable channels are separate. Comparison not printed.
+- Still no Shannon figure.
+- 10 µm vs 30 µm yield still unpulled head-to-head.
+- Maeda PEA diameter and pitch now quoted; prior "still unquoted" dead end remains as logged.
+
+## Open problems
+1. still open. Wire-rate still not the bound.
+2. started. Hahn 2026 adds 35.6% mean yield (41% to 34%) and >50% arrays ≥20% over 3 years on 96-channel platinum-metalized Utah in 14 BrainGate participants. Prior longevity numbers remain separate.
+3. still open. Crosstalk dB still missing.
+4. still empty of bits.
+5. still not a joint 3-pattern × 15/59 statement.
+6. still not a tracked-unit-through-delay experiment.
+7. independent-LFP-generator N still missing.
+8. Nisch 1994: original prints 60 gold microelectrodes (covered with platinum black), each 10 µm, 8×8 with 100 µm tip-to-tip, shunt >3 MΩ at 1 kHz. Prior citations (Duan, Rutten, Jaber, Chen, Salpavaara, Vidor) remain separate. Figure itself still not pulled.
+9. pagination mismatch logged.
+10. Nisch figure still not pulled.
+11. product not computed.
+12. slice 100 µm vs Potter 10 µm "range" unmerged.
+13–21. unchanged status.
+22. year-2 N: Barrese 2013 gives 61% of 26 arrays for a full second year, and 20/96 viable channels at 735 days. Not a site-count table.
+23. 10 µm vs 30 µm yield not pulled head-to-head.
+24. 30 µm; BMC did not sort; PRE forced 4 clusters/electrode on two cultures.
+25–230. status as previous list.
+231. Maeda: 1 mm spacing. Barrese: 735 days. Neither paper scores the spacing against the explant time.
+232. Maeda: platinized tips. Barrese: viable channels. Neither paper scores the plating against the yield.
+233. (not started) Maeda circular ~500 µm vs Barrese 61% of 26 arrays. Whether either paper scores the separation against the year-2 fraction.
+234. (not started) Maeda 8×8 grid vs Barrese 64/96 viable channels. Whether either paper scores the layout against the viable channels.
